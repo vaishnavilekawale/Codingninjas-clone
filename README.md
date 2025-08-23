@@ -8,8 +8,8 @@ This project is made for learning and practicing frontend development.
 ## ✨ Features
 - ⚡ Fast development with Vite  
 - 🎨 Styled with Tailwind CSS  
-- 🧩 Reusable React components  
-- 🛠️ ESLint + Prettier setup for clean code  
+- 🧩 Reusable React components (Navbar, Footer, etc.)  
+- 📄 Multiple pages (Home, About, Courses, Contact, Login, Blogs, Payment)  
 
 ---
 
@@ -36,17 +36,39 @@ npm install
 # Start development server
 npm run dev
 
+---
+
 Now open 👉 http://localhost:5173 in your browser.
+
+---
 
 ## 📂 Project Structure
 
-Codingninjas-clone/
-├── public/              # Static files
+codingninjas-clone/
+├── node_modules/
+├── public/
 ├── src/
-│   ├── assets/          # Images & icons
-│   ├── components/      # UI Components
+│   ├── assets/
+│   ├── components/
+│   │   ├── Footer.jsx
+│   │   └── Navbar.jsx
+│   ├── pages/
+│   │   ├── About.jsx
+│   │   ├── Blogs.jsx
+│   │   ├── Contact.jsx
+│   │   ├── Courses.jsx
+│   │   ├── Home.jsx
+│   │   ├── Login.jsx
+│   │   └── PaymentPage.jsx
 │   ├── App.jsx
+│   ├── index.css
 │   └── main.jsx
+├── .gitignore
+├── eslint.config.js
+├── index.html
 ├── package.json
+├── package-lock.json
+├── postcss.config.js
+├── tailwind.config.js
 ├── vite.config.js
 └── README.md
